@@ -32,3 +32,5 @@ export default {
 @tailwind components;
 @tailwind utilities;
 ```
+# Deployment
+Deployed into https://vercel.com/handysofts-projects
